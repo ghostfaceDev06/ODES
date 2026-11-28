@@ -32,7 +32,8 @@ The material is extract at subject IC881 - MÉTODOS NUMÉRICOS PARA A SOLUÇÃO 
 - Predictor and Corrector Method
 - Milne method
 - System of ODES
-- Shooting
+- Linear Shooting
+- Finite Difference Method
   
 ---
 
